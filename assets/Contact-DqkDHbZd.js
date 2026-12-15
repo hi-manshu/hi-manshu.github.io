@@ -1,0 +1,1 @@
+import{j as t}from"./index-Bdg9NYm7.js";import{C as a}from"./ContactSection-B5ffgN0g.js";import"./copy-DpUtZGMJ.js";function s(){return t.jsxs("div",{className:"relative container py-10 md:py-14 max-w-5xl",children:[t.jsx("div",{className:"page-glow","aria-hidden":!0}),t.jsx(a,{standalone:!0})]})}export{s as default};
